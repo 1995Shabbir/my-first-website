@@ -1,0 +1,1 @@
+window.FAIZ_SHEETS_ENDPOINT = "";

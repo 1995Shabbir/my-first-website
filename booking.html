@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register as a client and request a service booking with Faiz IT Solution.">
+  <meta name="theme-color" content="#101b3c">
+  <title>Client Registration &amp; Service Booking | Faiz IT Solution</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking-page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Faiz IT Solution home">
+        <img class="brand-mark" src="logo.svg" alt="" aria-hidden="true">
+        <span>Faiz <span class="brand-accent">IT Solution</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span><span class="sr-only">Open menu</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="how-we-work.html">How we work</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="internship.html">Internship</a></li>
+        <li><a class="active" href="booking.html" aria-current="page">Book a service</a></li>
+        <li><a href="client.html">Client lookup</a></li>
+        <li><a href="client-records.html">Client records</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="admin-link" href="contact.html#contact-form">Get a quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-main booking-main">
+    <section class="contact-section" aria-labelledby="booking-title">
+      <div class="contact-heading">
+        <span class="eyebrow">CLIENT REGISTRATION &amp; SERVICE REQUEST</span>
+        <h1 id="booking-title">Tell us what you need</h1>
+        <p>Register your contact details and request a service. We’ll review your request and contact you to discuss the scope and confirm availability.</p>
+      </div>
+
+      <div class="contact-layout booking-layout">
+        <aside class="contact-card contact-details booking-info" aria-labelledby="booking-info-title">
+          <div>
+            <h2 id="booking-info-title">What happens next?</h2>
+            <p class="card-intro">Your details help us keep your client profile and service requests organized.</p>
+          </div>
+          <div class="booking-info-step"><span>01</span><p><strong>Profile saved</strong>Your name and contact details are recorded in the client register.</p></div>
+          <div class="booking-info-step"><span>02</span><p><strong>Request recorded</strong>Each service request gets its own booking reference and starts as “Requested”.</p></div>
+          <div class="booking-info-step"><span>03</span><p><strong>Team follow-up</strong>We contact you to confirm requirements, availability, pricing, and next steps.</p></div>
+          <p class="booking-confirmation-note">The date and time you choose are preferences only. A booking is confirmed only after our team contacts you. Records are saved in local MySQL on this computer plus a browser-local copy; do not use a shared computer for client records.</p>
+        </aside>
+
+        <section class="contact-card contact-form-card booking-form-card" aria-labelledby="registration-form-title">
+          <h2 id="registration-form-title">Client and booking details</h2>
+          <p class="card-intro">Fields marked * are required. Please do not include passwords, payment information, or other sensitive data.</p>
+
+          <form id="booking-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="client-name">Full name <span aria-hidden="true">*</span></label>
+                <input id="client-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+              </div>
+              <div class="form-field">
+                <label for="client-email">Email address <span aria-hidden="true">*</span></label>
+                <input id="client-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              </div>
+              <div class="form-field">
+                <label for="client-phone">Phone number <span aria-hidden="true">*</span></label>
+                <input id="client-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" required>
+              </div>
+              <div class="form-field">
+                <label for="client-organization">Business / organization</label>
+                <input id="client-organization" name="organization" type="text" autocomplete="organization" maxlength="160">
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="booking-service">Service required <span aria-hidden="true">*</span></label>
+                <select id="booking-service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Web &amp; App Development</option>
+                  <option>Cloud &amp; IT Infrastructure</option>
+                  <option>Business Automation</option>
+                  <option>Cybersecurity &amp; Backup</option>
+                  <option>UI/UX &amp; Digital Design</option>
+                  <option>IT Consulting &amp; Support</option>
+                  <option>Network &amp; Wi-Fi Setup</option>
+                  <option>Data Backup &amp; Recovery Planning</option>
+                  <option>E-commerce Solutions</option>
+                  <option>SEO &amp; Digital Presence</option>
+                  <option>Software &amp; API Integration</option>
+                  <option>Database &amp; Reporting</option>
+                  <option>Other / Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="requested-date">Preferred date <span aria-hidden="true">*</span></label>
+                <input id="requested-date" name="requestedDate" type="date" required>
+              </div>
+              <div class="form-field">
+                <label for="preferred-time">Preferred time <span aria-hidden="true">*</span></label>
+                <select id="preferred-time" name="preferredTime" required>
+                  <option value="">Choose a time window</option>
+                  <option>9:00 AM - 11:00 AM</option>
+                  <option>11:00 AM - 1:00 PM</option>
+                  <option>1:00 PM - 3:00 PM</option>
+                  <option>3:00 PM - 6:00 PM</option>
+                </select>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="preferred-contact">How should we contact you? <span aria-hidden="true">*</span></label>
+                <select id="preferred-contact" name="preferredContact" required>
+                  <option value="">Choose a contact method</option>
+                  <option>Email</option>
+                  <option>Phone</option>
+                  <option>Either</option>
+                </select>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="project-details">Briefly describe what you need <span aria-hidden="true">*</span></label>
+                <textarea id="project-details" name="details" rows="5" maxlength="5000" placeholder="Share your goals, current setup, and any questions." required></textarea>
+              </div>
+              <div class="form-field form-field-wide booking-trap" aria-hidden="true">
+                <label for="booking-website">Leave this field empty</label>
+                <input id="booking-website" name="companyWebsite" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+            <label class="consent-field" for="booking-consent">
+              <input id="booking-consent" name="consent" type="checkbox" required>
+              <span>I agree that my client and booking details can be stored in local MySQL on this computer and in this browser, and sent to Google Sheets if it is configured, so the team can respond.</span>
+            </label>
+            <button class="submit-button" type="submit">Register &amp; request booking <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="booking-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="logo.svg" alt="" aria-hidden="true"><span>Faiz <span class="brand-accent">IT Solution</span></span></a>
+      <p>Thoughtful technology. Real-world impact.</p>
+      <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="how-we-work.html">How we work</a><a href="careers.html">Careers</a><a href="internship.html">Internship</a><a href="booking.html">Book a service</a><a href="contact.html">Contact</a></div>
+      <span class="copyright">© <span id="current-year"></span> Faiz IT Solution</span>
+      <p class="developer-credit">Developer: <strong>Shabbir Ansari</strong></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="sheets-config.js"></script>
+  <script src="api-client.js"></script>
+  <script src="client-store.js"></script>
+  <script src="booking.js"></script>
+  <script src="page-motion.js"></script>
+</body>
+</html>

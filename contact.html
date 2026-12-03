@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Faiz IT Solution for web development, automation, cloud, IT support, and project enquiries.">
+  <title>Contact Us | Faiz IT Solution</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Faiz IT Solution home">
+        <img class="brand-mark" src="logo.svg" alt="" aria-hidden="true">
+        <span>Faiz <span class="brand-accent">IT Solution</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="client.html">Client lookup</a></li>
+        <li><a href="client-records.html">Client records</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="internship.html">Internship</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="how-we-work.html">How we work</a></li>
+        <li><a href="booking.html">Book a service</a></li>
+        <li><a class="admin-link" href="#contact-form">Get a quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-main" id="contact">
+    <section class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-heading">
+        <span class="eyebrow">WE'RE HERE TO HELP</span>
+        <h1 id="contact-title">Let’s talk about your next project</h1>
+        <p>Need a website, smoother workflows, or practical IT support? Tell us what you have in mind and we’ll help you find a way forward.</p>
+      </div>
+
+      <div class="contact-layout">
+        <aside class="contact-card contact-details" aria-labelledby="details-title">
+          <div>
+            <h2 id="details-title">Contact information</h2>
+            <p class="card-intro">Choose the easiest way to get in touch with our team.</p>
+          </div>
+
+          <div class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">@</span>
+            <div>
+              <h3>Email us</h3>
+              <a href="mailto:kshuhana022@gmail.com">kshuhana022@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">☎</span>
+            <div>
+              <h3>Call us</h3>
+              <a href="tel:+919984991420">+91-9984991420</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">⌖</span>
+            <div>
+              <h3>Visit our website</h3>
+              <a href="https://www.faiz.itsolution.com" target="_blank" rel="noopener noreferrer">www.faiz.itsolution.com</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">⌖</span>
+            <div>
+              <h3>Office address</h3>
+              <p>Ward No. 7, Siddharthnagar (Malludih), Kasia, Kushinagar, Uttar Pradesh – 274402</p>
+            </div>
+          </div>
+
+          <div class="office-hours">
+            <h3>Office hours</h3>
+            <p>Monday – Saturday</p>
+            <p>9:00 AM – 6:00 PM</p>
+          </div>
+          <p class="contact-note">We look forward to hearing from you.</p>
+        </aside>
+
+        <section class="contact-card contact-form-card" aria-labelledby="form-title">
+          <h2 id="form-title">Send us a message</h2>
+          <p class="card-intro">Your enquiry is saved in local MySQL on this computer and in this browser. If Google Sheets is connected, it is submitted there too.</p>
+
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email address <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210">
+              </div>
+              <div class="form-field">
+                <label for="course">Service of interest</label>
+                <select id="course" name="course">
+                  <option value="">Select a course</option>
+                  <option value="web-app-development">Web & App Development</option>
+                  <option value="cloud-it-infrastructure">Cloud & IT Infrastructure</option>
+                  <option value="business-automation">Business Automation</option>
+                  <option value="cybersecurity-backup">Cybersecurity & Backup</option>
+                  <option value="ui-ux-digital-design">UI/UX & Digital Design</option>
+                  <option value="it-consulting-support">IT Consulting & Support</option>
+                  <option value="network-wifi-setup">Network & Wi-Fi Setup</option>
+                  <option value="data-backup-recovery">Data Backup & Recovery Planning</option>
+                  <option value="ecommerce-solutions">E-commerce Solutions</option>
+                  <option value="seo-digital-presence">SEO & Digital Presence</option>
+                  <option value="software-integration">Software & API Integration</option>
+                  <option value="database-reporting">Database & Reporting</option>
+                  <option>Other / Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="subject">Subject <span aria-hidden="true">*</span></label>
+                <input id="subject" name="subject" type="text" placeholder="How can we help?" required>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="message">Your message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+              <div class="form-field form-field-wide form-trap" aria-hidden="true">
+                <label for="company-website">Leave this field empty</label>
+                <input id="company-website" name="companyWebsite" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+            <label class="consent-field" for="sheet-consent">
+              <input id="sheet-consent" name="consent" type="checkbox" required>
+              <span>I agree that my enquiry details can be stored in local MySQL on this computer and in this browser, and sent to Google Sheets if it is configured, so the team can respond.</span>
+            </label>
+            <button class="submit-button" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="logo.svg" alt="" aria-hidden="true"><span>Faiz <span class="brand-accent">IT Solution</span></span></a>
+      <p>Thoughtful technology. Real-world impact.</p>
+      <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="how-we-work.html">How we work</a><a href="careers.html">Careers</a><a href="internship.html">Internship</a><a href="booking.html">Book a service</a><a href="contact.html">Contact</a></div>
+      <span class="copyright">© <span id="current-year"></span> Faiz IT Solution</span>
+      <p class="developer-credit">Developer: <strong>Shabbir Ansari</strong></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="sheets-config.js"></script>
+  <script src="api-client.js"></script>
+  <script src="client-store.js"></script>
+  <script src="contact.js"></script>
+  <script src="page-motion.js"></script>
+</body>
+</html>
