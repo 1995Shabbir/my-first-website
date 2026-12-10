@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://1995shabbir.github.io/my-first-website/sitemap.xml
+Sitemap: https://faiz-it-solution-production.up.railway.app/sitemap.xml
