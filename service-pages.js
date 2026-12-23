@@ -71,7 +71,7 @@ if (detailContainer) {
         </div>
         <div class="detail-hero-icon" aria-hidden="true">${service.icon}</div>
       </section>
-      <div class="row g-4 detail-info-grid">
+      ${service.slug === "database-reporting" ? '<section class="detail-bottom-cta"><div><span class="section-kicker">FREE WINDOWS APP</span><h2>Download the Business Analysis Dashboard</h2><p>Download the free Windows installer.</p></div><a class="hero-button" href="https://github.com/1995Shabbir/my-first-website/releases/latest/download/BusinessAnalysisDashboardSetup.exe">Download for Windows</a></section>' : ""}<div class="row g-4 detail-info-grid">
         <section class="col-lg-7">
           <div class="detail-info-card">
             <span class="section-kicker">WHAT'S INCLUDED</span>
